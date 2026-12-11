@@ -8,7 +8,9 @@
 
 ## 一、简介
 
-本仓库放水下的机器资料，技术报告，机械3d文件等。
+本仓库存放了 ***E²电工电子-双电联盟*** 所积累的水下机器人相关资料、技术手册、机械3d文件等技术资产
+
+同时为社员提供了水下机器人主题的LaTeX通用技术报告模板，以及地面站的配置教学与部分技术细节摘要
 
 ## 二、重要更新说明
 
@@ -17,6 +19,7 @@
 - 26.11.10 上传地面站配置教程视频
 - 26.11.11 上传水上机器人技术报告通用模板
 - 26.11.16 上传QGC地面站源码摘要
+- 26.12.11 调整优化了文件夹分支结构
 
 ## 三、上海海事大学水下机器人技术报告通用范本
 
@@ -72,8 +75,8 @@
 至于获取完整代码，请到官方仓库下载↓↓
 
 #### 来源与分享
-- 地面站：[QGroundControl v3.5.6](https://github.com/mavlink/qgroundcontrol/tree/v3.5.6)。
-- 机器人：[ArduPilot / ArduSub-3.5.4](https://github.com/ArduPilot/ardupilot/tree/ArduSub-3.5.4)。
+- 地面站：[QGroundControl v3.5.6](https://github.com/mavlink/qgroundcontrol/tree/v3.5.6)
+- 机器人：[ArduPilot / ArduSub-3.5.4](https://github.com/ArduPilot/ardupilot/tree/ArduSub-3.5.4)
 - 精选文件、版本与 SHA256 见 `来源与清单.json`；体积与完整性结果见 `校验结果.json`。
 - 源文件保留上游版权及许可证；配置采用通用待填模板，适合公开分享。
 
